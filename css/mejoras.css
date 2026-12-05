@@ -1,0 +1,9 @@
+.mp-barra{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;padding:1rem;font-family:Roboto,sans-serif}
+.mp-barra input,.mp-barra button{font:inherit;padding:.55rem 1rem;border-radius:99px;border:1px solid #888;margin-left:.3rem}
+.mp-barra button{cursor:pointer}
+.videos__item[hidden]{display:none!important}
+.videos__item iframe{border-radius:12px}
+body.oscuro,body.oscuro header,body.oscuro .cabecera__container,body.oscuro .menu__container,body.oscuro footer{background:#0f0f0f;color:#f1f1f1}
+body.oscuro .menu__itens,body.oscuro h3,body.oscuro p,body.oscuro h2{color:#f1f1f1}
+body.oscuro .icono-item::before{filter:invert(1)}
+:focus-visible{outline:3px solid #167bf7;outline-offset:2px}
